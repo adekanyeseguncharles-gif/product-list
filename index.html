@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .desert{
+        color: rgb(57, 11, 11);
+        margin-left: 150px;
+    }
+
+    .main-menu{
+        display: grid;
+        grid-template-columns: 350px 370px 1fr;
+        row-gap: 20px;
+    }
+
+    .menu{
+        display: flex;
+        flex-direction: column;
+        margin-left: 150px;
+    }
+
+    .image{
+        width: 200px;
+        border-radius: 5px;
+    }
+
+    .add{
+        height: 30px;
+        width: 120px;
+        border-radius: 15px;
+        background-color: white;
+        color: rgb(57, 11, 11);
+        font-weight: 600;
+        border-color: rgb(57, 11, 11);
+        border: 1px solid;
+        margin-top: -17px;
+        margin-left: 35px;
+        transition: 0.2s;
+    }
+
+    .add:hover{
+        background-color: rgb(57, 11, 11);
+        color: white;
+    }
+
+    .first-waffle{
+        font-size: 15px;
+        color: rgb(57, 11, 11);
+        line-height: 1px;
+    }
+
+    .sec-waffle{
+        color: rgb(57, 11, 11);
+        line-height: 1px;
+        margin-top: 5px;
+    }
+
+    .money{
+       color: rgb(212, 41, 41);
+       line-height: 1px;
+       margin-top: 5px; 
+    }
+
+    /* ===== MEDIA QUERIES ===== */
+
+    /* Medium devices (tablets) */
+    @media (max-width: 1024px){
+        .desert{
+            margin-left: 50px;
+            font-size: 28px;
+        }
+        .main-menu{
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .menu{
+            margin-left: 20px;
+            align-items: center;
+        }
+        .image{
+            width: 180px;
+        }
+        .add{
+            margin-left: 0;
+        }
+    }
+
+    /* Small devices (phones) */
+    @media (max-width: 768px){
+        .desert{
+            margin-left: 20px;
+            font-size: 24px;
+        }
+        .main-menu{
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        .menu{
+            margin-left: 0;
+            align-items: center;
+        }
+        .image{
+            width: 150px;
+        }
+        .add{
+            margin-left: 0;
+        }
+    }
+
+    /* Extra small devices (small phones) */
+    @media (max-width: 480px){
+        .desert{
+            margin-left: 10px;
+            font-size: 20px;
+        }
+        .image{
+            width: 130px;
+        }
+        .first-waffle, .sec-waffle, .money{
+            text-align: center;
+        }
+        .add{
+            width: 100px;
+            height: 28px;
+        }
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h1 class="desert">Desserts</h1>
+        </div>
+        <div class="main-menu">
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/waffle-image.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Waffle</p>
+                <h4 class="sec-waffle">Waffle with Berries</h4>
+                <p class="money">$6.50</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/creme-brulee.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Creme Brulee</p>
+                <h4 class="sec-waffle">Vanilla Bean Creme Brulee</h4>
+                <p class="money">$7.00</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/macaron.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Macaron</p>
+                <h4 class="sec-waffle">Macaron Mix of Five</h4>
+                <p class="money">$8.00</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/tiramisu.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Tiramisu</p>
+                <h4 class="sec-waffle">Classic Tiramisu</h4>
+                <p class="money">$5.50</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/baklava.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Baklava</p>
+                <h4 class="sec-waffle">Pistachio Baklava</h4>
+                <p class="money">$4.00</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/pie.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Pie</p>
+                <h4 class="sec-waffle">Lemon Meringue</h4>
+                <p class="money">$5.00</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/cake.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Cake</p>
+                <h4 class="sec-waffle">Red Velvet Cake</h4>
+                <p class="money">$4.50</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/brownie.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Brownie</p>
+                <h4 class="sec-waffle">Salted Caramel Brownie</h4>
+                <p class="money">$5.50</p>
+            </div>
+            <div class="menu">
+                <img src="/Frontend mentor/product-list/FEM-images/panna-cotta.png" alt="" class="image">
+                <button class="add">Add to cart</button>
+                <p class="first-waffle">Panna Cotta</p>
+                <h4 class="sec-waffle">Vanilla Panna Cotta</h4>
+                <p class="money">$6.50</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
